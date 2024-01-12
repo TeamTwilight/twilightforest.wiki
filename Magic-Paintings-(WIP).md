@@ -28,3 +28,7 @@ While unlike in a vanilla painting, a texture is allowed to have semi and fully 
 * Day Time: Slowly changes the opacity based on how long it is until either midnight or noon, where it peaks.
 * Day Time Sharp: Sets the opacity to full or zero, depending on what time of day it is.
 * Sine Time: The opacity shifts between full and zero at a steady pace.
+* Health: The opacity is equal to how much health the player currently has, relative to their max health.
+* Hunger: The opacity is equal to how hungry the player currently is.
+* Holding item: The layer becomes fully opaque when the player is holding a specific item, the layer is invisible otherwise.
+ (The item that the player must hold has to be specified via the optional `item_stack` field.)
